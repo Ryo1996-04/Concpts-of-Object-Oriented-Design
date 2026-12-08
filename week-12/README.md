@@ -29,6 +29,7 @@
 | [SelectionSort.java](src/SelectionSort.java) | Sorting p.5–12：selection sort 每一輪印出 min 與交換，p.6 `15 2 10 8 5` 和 p.9 練習；recursive 版（修正 `frist` 與 `scan <= last`） |
 | [InsertionSort.java](src/InsertionSort.java) | Sorting p.13–20：insertion sort 每一輪插在哪裡，p.16、p.17 和 p.19 練習 |
 | [MergeSort.java](src/MergeSort.java) | Sorting p.21–30：merge sort 每一次 merge，p.27 `7 5 9 3 6 0 2 4` 和 p.28 練習；補上 private 方法缺的 generic 宣告 |
+| [MergeSortAnnotated.java](src/MergeSortAnnotated.java) | Sorting p.22–30：完整 merge sort，每一步中文註解對照 p.23 的 ①–④ 步驟、p.26 虛擬碼變數名稱；執行時印出 p.27 圖上的步驟編號 1–21（切分與合併） |
 | [Searching.java](src/Searching.java) | Sorting p.31–41：sequential search 迴圈與 recursive 版、binary search 印出每次看的 `a[mid]`（p.39 找 8、找不到的 16）、`Arrays.sort` 與 `Arrays.binarySearch` |
 | [IndirectRecursion.java](src/IndirectRecursion.java) | p.32–33：tail recursion 改迴圈、tail 版 factorial、`isEven` / `isOdd` mutual recursion、A → B → C → A |
 
@@ -54,5 +55,6 @@ java -cp week-12/bin BubbleSort
 java -cp week-12/bin SelectionSort
 java -cp week-12/bin InsertionSort
 java -cp week-12/bin MergeSort
+java -cp week-12/bin MergeSortAnnotated
 java -cp week-12/bin Searching
 ```

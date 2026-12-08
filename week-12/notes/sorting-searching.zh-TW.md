@@ -574,6 +574,7 @@ merge 7: [2, 4, 6, 9] + [3, 5, 7, 8] -> [2, 3, 4, 5, 6, 7, 8, 9]
 - `(T[]) new Comparable<?>[a.length]`：Java **不能 `new T[n]`**（Week 10：generic 型別在 runtime 被 erase 掉），所以先開 `Comparable[]` 再 cast，compiler 會給 unchecked warning。
 - `merge(a, tmp, left, center + 1, right)`：左半是 `left..right-1`，右半是 `right..rightEnd`（參數名稱有點容易混淆）。
 - `<= 0` 而不是 `< 0`：一樣大時先拿左邊的，相同的值保持原本順序（**stable**）。
+- 完整程式（每一步都有中文註解，對照 p.23 的 ①–④ 步驟和 p.27 的編號 1–21）：[複習筆記 3.6 節](sorting-complexity-review.zh-TW.md#36-完整程式中文註解對照投影片步驟)、[`MergeSortAnnotated.java`](../src/MergeSortAnnotated.java)。
 
 ### 複雜度
 
