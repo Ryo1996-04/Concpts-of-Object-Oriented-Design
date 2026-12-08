@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 444" width="900" height="444" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="444" fill="#ffffff"/>
+<text x="450" y="28" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">PriorityQueue&lt;String&gt; (p.35): remove() always takes the highest priority</text>
+<text x="403.0" y="60" text-anchor="middle" font-size="13" fill="#b3261e">highest priority (removed next)</text>
+<text x="691.0" y="60" text-anchor="middle" font-size="13" fill="#656d76">lowest</text>
+<text x="16" y="98" font-size="15" font-weight="600" fill="#1f2328">1</text>
+<text x="48" y="98" font-size="14" fill="#444c56">add("Jane")</text>
+<rect x="360" y="76" width="86" height="32" rx="16" fill="#dff3e3" stroke="#2f6f3e" stroke-width="2"/>
+<text x="403.0" y="97" text-anchor="middle" font-size="14" fill="#1f2328">Jane</text>
+<text x="16" y="150" font-size="15" font-weight="600" fill="#1f2328">2</text>
+<text x="48" y="150" font-size="14" fill="#444c56">add("Jim")</text>
+<rect x="360" y="128" width="86" height="32" rx="16" fill="#ffe8cc" stroke="#2f80d1" stroke-width="2"/>
+<text x="403.0" y="149" text-anchor="middle" font-size="14" fill="#1f2328">Jane</text>
+<rect x="456" y="128" width="86" height="32" rx="16" fill="#dff3e3" stroke="#2f6f3e" stroke-width="2"/>
+<text x="499.0" y="149" text-anchor="middle" font-size="14" fill="#1f2328">Jim</text>
+<text x="16" y="202" font-size="15" font-weight="600" fill="#1f2328">3</text>
+<text x="48" y="202" font-size="14" fill="#444c56">add("Jill")</text>
+<rect x="360" y="180" width="86" height="32" rx="16" fill="#ffe8cc" stroke="#2f80d1" stroke-width="2"/>
+<text x="403.0" y="201" text-anchor="middle" font-size="14" fill="#1f2328">Jane</text>
+<rect x="456" y="180" width="86" height="32" rx="16" fill="#dff3e3" stroke="#2f6f3e" stroke-width="2"/>
+<text x="499.0" y="201" text-anchor="middle" font-size="14" fill="#1f2328">Jill</text>
+<rect x="552" y="180" width="86" height="32" rx="16" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="595.0" y="201" text-anchor="middle" font-size="14" fill="#1f2328">Jim</text>
+<text x="16" y="254" font-size="15" font-weight="600" fill="#1f2328">4</text>
+<text x="48" y="254" font-size="14" fill="#444c56">name = remove() → Jane</text>
+<rect x="360" y="232" width="86" height="32" rx="16" fill="#ffe8cc" stroke="#2f80d1" stroke-width="2"/>
+<text x="403.0" y="253" text-anchor="middle" font-size="14" fill="#1f2328">Jill</text>
+<rect x="456" y="232" width="86" height="32" rx="16" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="499.0" y="253" text-anchor="middle" font-size="14" fill="#1f2328">Jim</text>
+<g transform="rotate(-14 287.0 248)"><rect x="244" y="232" width="86" height="32" rx="16" fill="#fde2e1" stroke="#b3261e" stroke-width="2" stroke-dasharray="5 3"/><text x="287.0" y="253" text-anchor="middle" font-size="14" fill="#b3261e">Jane</text></g>
+<text x="16" y="306" font-size="15" font-weight="600" fill="#1f2328">5</text>
+<text x="48" y="306" font-size="14" fill="#444c56">add(name)  (Jane)</text>
+<rect x="360" y="284" width="86" height="32" rx="16" fill="#dff3e3" stroke="#2f6f3e" stroke-width="2"/>
+<text x="403.0" y="305" text-anchor="middle" font-size="14" fill="#1f2328">Jane</text>
+<rect x="456" y="284" width="86" height="32" rx="16" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="499.0" y="305" text-anchor="middle" font-size="14" fill="#1f2328">Jill</text>
+<rect x="552" y="284" width="86" height="32" rx="16" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="595.0" y="305" text-anchor="middle" font-size="14" fill="#1f2328">Jim</text>
+<text x="16" y="358" font-size="15" font-weight="600" fill="#1f2328">6</text>
+<text x="48" y="358" font-size="14" fill="#444c56">add("Jess")</text>
+<rect x="360" y="336" width="86" height="32" rx="16" fill="#ffe8cc" stroke="#2f80d1" stroke-width="2"/>
+<text x="403.0" y="357" text-anchor="middle" font-size="14" fill="#1f2328">Jane</text>
+<rect x="456" y="336" width="86" height="32" rx="16" fill="#dff3e3" stroke="#2f6f3e" stroke-width="2"/>
+<text x="499.0" y="357" text-anchor="middle" font-size="14" fill="#1f2328">Jess</text>
+<rect x="552" y="336" width="86" height="32" rx="16" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="595.0" y="357" text-anchor="middle" font-size="14" fill="#1f2328">Jill</text>
+<rect x="648" y="336" width="86" height="32" rx="16" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="691.0" y="357" text-anchor="middle" font-size="14" fill="#1f2328">Jim</text>
+<text x="450" y="414" text-anchor="middle" font-size="12" fill="#656d76">Drawn in priority order (String compareTo = alphabetical). Green = just added: it goes to its priority spot, not to the back.</text>
+<text x="450" y="432" text-anchor="middle" font-size="12" fill="#656d76">Orange = highest priority. Red dashed = removed by remove(). Inside, Java keeps a heap, so println may show a different order.</text>
+</svg>

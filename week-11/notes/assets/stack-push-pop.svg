@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Segoe UI, Arial, sans-serif">
+<rect width="920" height="420" fill="#ffffff"/>
+<text x="460" y="28" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">Stack: push five names, then pop twice (LIFO)</text>
+<rect x="17.7" y="296" width="96" height="30" rx="10" fill="#cfe6ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="65.7" y="317" text-anchor="middle" font-size="15" fill="#1f2328">Jim</text>
+<text x="65.7" y="290" text-anchor="middle" font-size="12" fill="#b3261e">top ↓</text>
+<line x1="11.7" y1="330" x2="119.7" y2="330" stroke="#656d76" stroke-width="2"/>
+<text x="65.7" y="356" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">(a)</text>
+<text x="65.7" y="378" text-anchor="middle" font-size="13" fill="#444c56">push("Jim")</text>
+<rect x="149.1" y="296" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="197.1" y="317" text-anchor="middle" font-size="15" fill="#1f2328">Jim</text>
+<rect x="149.1" y="262" width="96" height="30" rx="10" fill="#cfe6ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="197.1" y="283" text-anchor="middle" font-size="15" fill="#1f2328">Jess</text>
+<text x="197.1" y="256" text-anchor="middle" font-size="12" fill="#b3261e">top ↓</text>
+<line x1="143.1" y1="330" x2="251.1" y2="330" stroke="#656d76" stroke-width="2"/>
+<text x="197.1" y="356" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">(b)</text>
+<text x="197.1" y="378" text-anchor="middle" font-size="13" fill="#444c56">push("Jess")</text>
+<rect x="280.6" y="296" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="328.6" y="317" text-anchor="middle" font-size="15" fill="#1f2328">Jim</text>
+<rect x="280.6" y="262" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="328.6" y="283" text-anchor="middle" font-size="15" fill="#1f2328">Jess</text>
+<rect x="280.6" y="228" width="96" height="30" rx="10" fill="#cfe6ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="328.6" y="249" text-anchor="middle" font-size="15" fill="#1f2328">Jill</text>
+<text x="328.6" y="222" text-anchor="middle" font-size="12" fill="#b3261e">top ↓</text>
+<line x1="274.6" y1="330" x2="382.6" y2="330" stroke="#656d76" stroke-width="2"/>
+<text x="328.6" y="356" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">(c)</text>
+<text x="328.6" y="378" text-anchor="middle" font-size="13" fill="#444c56">push("Jill")</text>
+<rect x="412.0" y="296" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="460.0" y="317" text-anchor="middle" font-size="15" fill="#1f2328">Jim</text>
+<rect x="412.0" y="262" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="460.0" y="283" text-anchor="middle" font-size="15" fill="#1f2328">Jess</text>
+<rect x="412.0" y="228" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="460.0" y="249" text-anchor="middle" font-size="15" fill="#1f2328">Jill</text>
+<rect x="412.0" y="194" width="96" height="30" rx="10" fill="#cfe6ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="460.0" y="215" text-anchor="middle" font-size="15" fill="#1f2328">Jane</text>
+<text x="460.0" y="188" text-anchor="middle" font-size="12" fill="#b3261e">top ↓</text>
+<line x1="406.0" y1="330" x2="514.0" y2="330" stroke="#656d76" stroke-width="2"/>
+<text x="460.0" y="356" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">(d)</text>
+<text x="460.0" y="378" text-anchor="middle" font-size="13" fill="#444c56">push("Jane")</text>
+<rect x="543.4" y="296" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="591.4" y="317" text-anchor="middle" font-size="15" fill="#1f2328">Jim</text>
+<rect x="543.4" y="262" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="591.4" y="283" text-anchor="middle" font-size="15" fill="#1f2328">Jess</text>
+<rect x="543.4" y="228" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="591.4" y="249" text-anchor="middle" font-size="15" fill="#1f2328">Jill</text>
+<rect x="543.4" y="194" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="591.4" y="215" text-anchor="middle" font-size="15" fill="#1f2328">Jane</text>
+<rect x="543.4" y="160" width="96" height="30" rx="10" fill="#cfe6ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="591.4" y="181" text-anchor="middle" font-size="15" fill="#1f2328">Joe</text>
+<text x="591.4" y="154" text-anchor="middle" font-size="12" fill="#b3261e">top ↓</text>
+<line x1="537.4" y1="330" x2="645.4" y2="330" stroke="#656d76" stroke-width="2"/>
+<text x="591.4" y="356" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">(e)</text>
+<text x="591.4" y="378" text-anchor="middle" font-size="13" fill="#444c56">push("Joe")</text>
+<rect x="674.9" y="296" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="722.9" y="317" text-anchor="middle" font-size="15" fill="#1f2328">Jim</text>
+<rect x="674.9" y="262" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="722.9" y="283" text-anchor="middle" font-size="15" fill="#1f2328">Jess</text>
+<rect x="674.9" y="228" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="722.9" y="249" text-anchor="middle" font-size="15" fill="#1f2328">Jill</text>
+<rect x="674.9" y="194" width="96" height="30" rx="10" fill="#cfe6ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="722.9" y="215" text-anchor="middle" font-size="15" fill="#1f2328">Jane</text>
+<g transform="rotate(-18 722.9 145)"><rect x="674.9" y="130" width="96" height="30" rx="10" fill="#fde2e1" stroke="#b3261e" stroke-width="2" stroke-dasharray="5 3"/><text x="722.9" y="151" text-anchor="middle" font-size="15" fill="#b3261e">Joe</text></g>
+<text x="722.9" y="188" text-anchor="middle" font-size="12" fill="#b3261e">top ↓</text>
+<line x1="668.9" y1="330" x2="776.9" y2="330" stroke="#656d76" stroke-width="2"/>
+<text x="722.9" y="356" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">(f)</text>
+<text x="722.9" y="378" text-anchor="middle" font-size="13" fill="#444c56">pop() → Joe</text>
+<rect x="806.3" y="296" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="854.3" y="317" text-anchor="middle" font-size="15" fill="#1f2328">Jim</text>
+<rect x="806.3" y="262" width="96" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="854.3" y="283" text-anchor="middle" font-size="15" fill="#1f2328">Jess</text>
+<rect x="806.3" y="228" width="96" height="30" rx="10" fill="#cfe6ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="854.3" y="249" text-anchor="middle" font-size="15" fill="#1f2328">Jill</text>
+<g transform="rotate(-18 854.3 179)"><rect x="806.3" y="164" width="96" height="30" rx="10" fill="#fde2e1" stroke="#b3261e" stroke-width="2" stroke-dasharray="5 3"/><text x="854.3" y="185" text-anchor="middle" font-size="15" fill="#b3261e">Jane</text></g>
+<text x="854.3" y="222" text-anchor="middle" font-size="12" fill="#b3261e">top ↓</text>
+<line x1="800.3" y1="330" x2="908.3" y2="330" stroke="#656d76" stroke-width="2"/>
+<text x="854.3" y="356" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">(g)</text>
+<text x="854.3" y="378" text-anchor="middle" font-size="13" fill="#444c56">pop() → Jane</text>
+<text x="460" y="408" text-anchor="middle" font-size="12" fill="#656d76">Darker box = top. Red dashed box = the element pop() just removed and returned.</text>
+</svg>

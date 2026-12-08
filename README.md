@@ -13,6 +13,8 @@ Java 課堂程式與學習筆記，依週次整理。筆記以英文技術名詞
 | [Week 8](week-08/README.md) | ArrayList, Abstract Classes, Interfaces | [src](week-08/src) | [ArrayList / Abstract / Interface](week-08/notes/arraylist-abstract-interfaces.zh-TW.md) ([English](week-08/notes/arraylist-abstract-interfaces.en.md)) |
 | [Week 9](week-09/README.md) | Enum Types；main、args 與 Scanner；Exception Handling | [src](week-09/src) | [Enum](week-09/notes/enum.zh-TW.md) ([English](week-09/notes/enum.en.md)) · [main / Scanner](week-09/notes/main-and-scanner.zh-TW.md) ([English](week-09/notes/main-and-scanner.en.md)) · [Exception Handling](week-09/notes/exception-handling.zh-TW.md) ([English](week-09/notes/exception-handling.en.md)) |
 | [Week 10](week-10/README.md) | Generics | [src](week-10/src) | [Generics（p.1–15）](week-10/notes/generics.zh-TW.md) ([English](week-10/notes/generics.en.md)) |
+| [Week 11](week-11/README.md) | Collection Framework：List、Set、Stack、Queue、Deque、Priority Queue | [src](week-11/src) | [Collection Framework](week-11/notes/collections.zh-TW.md)（English 尚未整理） |
+| [Week 12](week-12/README.md) | Recursion；Sorting and Searching | [src](week-12/src) | [Recursion](week-12/notes/recursion.zh-TW.md) · [Sorting and Searching](week-12/notes/sorting-searching.zh-TW.md) · [排序與搜尋複習](week-12/notes/sorting-complexity-review.zh-TW.md)（English 尚未整理） |
 
 ## 講義與筆記對照
 
@@ -30,6 +32,9 @@ Java 課堂程式與學習筆記，依週次整理。筆記以英文技術名詞
 | `8_Abstract classes And Interfaces.pdf`（32 頁） | Week 8、Week 9 | p.1–31 | — |
 | `9_Exception Handling in Java.pdf`（41 頁） | Week 9 | p.3–30 | p.31–40（Unit Testing、JUnit） |
 | `10_Generics.pdf`（21 頁） | Week 10 | p.1–15（p.9–15 依課堂白板、範例與問答整理） | p.16–20 |
+| `11_Collection Framework Classes.pdf`（37 頁） | Week 11 | p.1–36（課前預習版） | 課堂討論待補 |
+| `12_Recursion.pdf`（34 頁） | Week 12 | p.1–33（課堂講到 p.32 tail recursion） | p.33 課堂討論待補 |
+| `13_Sorting+and+Searching+Algorithms.pptx`（42 張） | Week 12 | p.1–41（課前預習版） | 課堂討論待補 |
 
 ## Directory structure
 
@@ -64,7 +69,15 @@ Java 課堂程式與學習筆記，依週次整理。筆記以英文技術名詞
 │   ├── README.md
 │   ├── src/
 │   └── notes/
-└── week-10/
+├── week-10/
+│   ├── README.md
+│   ├── src/
+│   └── notes/
+├── week-11/
+│   ├── README.md
+│   ├── src/
+│   └── notes/
+└── week-12/
     ├── README.md
     ├── src/
     └── notes/

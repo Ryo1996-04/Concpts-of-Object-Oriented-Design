@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 488" width="900" height="488" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="488" fill="#ffffff"/>
+<text x="450" y="28" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">Queue: enqueue at the back, dequeue from the front (FIFO)</text>
+<text x="373.0" y="56" text-anchor="middle" font-size="13" fill="#b3261e">front</text>
+<text x="749.0" y="56" text-anchor="middle" font-size="13" fill="#2f6f3e">back (rear)</text>
+<text x="20" y="91" font-size="16" font-weight="600" fill="#1f2328">(a)</text>
+<text x="60" y="91" font-size="14" fill="#444c56">enqueue("Jim")</text>
+<rect x="330" y="70" width="86" height="30" rx="10" fill="#ffe8cc" stroke="#2f80d1" stroke-width="2"/>
+<text x="373.0" y="90" text-anchor="middle" font-size="14" fill="#1f2328">Jim</text>
+<text x="20" y="137" font-size="16" font-weight="600" fill="#1f2328">(b)</text>
+<text x="60" y="137" font-size="14" fill="#444c56">enqueue("Jess")</text>
+<rect x="330" y="116" width="86" height="30" rx="10" fill="#ffe8cc" stroke="#2f80d1" stroke-width="2"/>
+<text x="373.0" y="136" text-anchor="middle" font-size="14" fill="#1f2328">Jim</text>
+<rect x="424" y="116" width="86" height="30" rx="10" fill="#dff3e3" stroke="#2f80d1" stroke-width="2"/>
+<text x="467.0" y="136" text-anchor="middle" font-size="14" fill="#1f2328">Jess</text>
+<text x="20" y="183" font-size="16" font-weight="600" fill="#1f2328">(c)</text>
+<text x="60" y="183" font-size="14" fill="#444c56">enqueue("Jill")</text>
+<rect x="330" y="162" width="86" height="30" rx="10" fill="#ffe8cc" stroke="#2f80d1" stroke-width="2"/>
+<text x="373.0" y="182" text-anchor="middle" font-size="14" fill="#1f2328">Jim</text>
+<rect x="424" y="162" width="86" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="467.0" y="182" text-anchor="middle" font-size="14" fill="#1f2328">Jess</text>
+<rect x="518" y="162" width="86" height="30" rx="10" fill="#dff3e3" stroke="#2f80d1" stroke-width="2"/>
+<text x="561.0" y="182" text-anchor="middle" font-size="14" fill="#1f2328">Jill</text>
+<text x="20" y="229" font-size="16" font-weight="600" fill="#1f2328">(d)</text>
+<text x="60" y="229" font-size="14" fill="#444c56">enqueue("Jane")</text>
+<rect x="330" y="208" width="86" height="30" rx="10" fill="#ffe8cc" stroke="#2f80d1" stroke-width="2"/>
+<text x="373.0" y="228" text-anchor="middle" font-size="14" fill="#1f2328">Jim</text>
+<rect x="424" y="208" width="86" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="467.0" y="228" text-anchor="middle" font-size="14" fill="#1f2328">Jess</text>
+<rect x="518" y="208" width="86" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="561.0" y="228" text-anchor="middle" font-size="14" fill="#1f2328">Jill</text>
+<rect x="612" y="208" width="86" height="30" rx="10" fill="#dff3e3" stroke="#2f80d1" stroke-width="2"/>
+<text x="655.0" y="228" text-anchor="middle" font-size="14" fill="#1f2328">Jane</text>
+<text x="20" y="275" font-size="16" font-weight="600" fill="#1f2328">(e)</text>
+<text x="60" y="275" font-size="14" fill="#444c56">enqueue("Joe")</text>
+<rect x="330" y="254" width="86" height="30" rx="10" fill="#ffe8cc" stroke="#2f80d1" stroke-width="2"/>
+<text x="373.0" y="274" text-anchor="middle" font-size="14" fill="#1f2328">Jim</text>
+<rect x="424" y="254" width="86" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="467.0" y="274" text-anchor="middle" font-size="14" fill="#1f2328">Jess</text>
+<rect x="518" y="254" width="86" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="561.0" y="274" text-anchor="middle" font-size="14" fill="#1f2328">Jill</text>
+<rect x="612" y="254" width="86" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="655.0" y="274" text-anchor="middle" font-size="14" fill="#1f2328">Jane</text>
+<rect x="706" y="254" width="86" height="30" rx="10" fill="#dff3e3" stroke="#2f80d1" stroke-width="2"/>
+<text x="749.0" y="274" text-anchor="middle" font-size="14" fill="#1f2328">Joe</text>
+<text x="20" y="321" font-size="16" font-weight="600" fill="#1f2328">(f)</text>
+<text x="60" y="321" font-size="14" fill="#444c56">dequeue() → Jim</text>
+<g transform="rotate(-14 270 315)"><rect x="222" y="300" width="86" height="30" rx="10" fill="#fde2e1" stroke="#b3261e" stroke-width="2" stroke-dasharray="5 3"/><text x="265" y="320" text-anchor="middle" font-size="14" fill="#b3261e">Jim</text></g>
+<rect x="330" y="300" width="86" height="30" rx="10" fill="#ffe8cc" stroke="#2f80d1" stroke-width="2"/>
+<text x="373.0" y="320" text-anchor="middle" font-size="14" fill="#1f2328">Jess</text>
+<rect x="424" y="300" width="86" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="467.0" y="320" text-anchor="middle" font-size="14" fill="#1f2328">Jill</text>
+<rect x="518" y="300" width="86" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="561.0" y="320" text-anchor="middle" font-size="14" fill="#1f2328">Jane</text>
+<rect x="612" y="300" width="86" height="30" rx="10" fill="#dff3e3" stroke="#2f80d1" stroke-width="2"/>
+<text x="655.0" y="320" text-anchor="middle" font-size="14" fill="#1f2328">Joe</text>
+<text x="20" y="367" font-size="16" font-weight="600" fill="#1f2328">(g)</text>
+<text x="60" y="367" font-size="14" fill="#444c56">enqueue("Jerry")</text>
+<rect x="330" y="346" width="86" height="30" rx="10" fill="#ffe8cc" stroke="#2f80d1" stroke-width="2"/>
+<text x="373.0" y="366" text-anchor="middle" font-size="14" fill="#1f2328">Jess</text>
+<rect x="424" y="346" width="86" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="467.0" y="366" text-anchor="middle" font-size="14" fill="#1f2328">Jill</text>
+<rect x="518" y="346" width="86" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="561.0" y="366" text-anchor="middle" font-size="14" fill="#1f2328">Jane</text>
+<rect x="612" y="346" width="86" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="655.0" y="366" text-anchor="middle" font-size="14" fill="#1f2328">Joe</text>
+<rect x="706" y="346" width="86" height="30" rx="10" fill="#dff3e3" stroke="#2f80d1" stroke-width="2"/>
+<text x="749.0" y="366" text-anchor="middle" font-size="14" fill="#1f2328">Jerry</text>
+<text x="20" y="413" font-size="16" font-weight="600" fill="#1f2328">(h)</text>
+<text x="60" y="413" font-size="14" fill="#444c56">dequeue() → Jess</text>
+<g transform="rotate(-14 270 407)"><rect x="222" y="392" width="86" height="30" rx="10" fill="#fde2e1" stroke="#b3261e" stroke-width="2" stroke-dasharray="5 3"/><text x="265" y="412" text-anchor="middle" font-size="14" fill="#b3261e">Jess</text></g>
+<rect x="330" y="392" width="86" height="30" rx="10" fill="#ffe8cc" stroke="#2f80d1" stroke-width="2"/>
+<text x="373.0" y="412" text-anchor="middle" font-size="14" fill="#1f2328">Jill</text>
+<rect x="424" y="392" width="86" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="467.0" y="412" text-anchor="middle" font-size="14" fill="#1f2328">Jane</text>
+<rect x="518" y="392" width="86" height="30" rx="10" fill="#eef5ff" stroke="#2f80d1" stroke-width="2"/>
+<text x="561.0" y="412" text-anchor="middle" font-size="14" fill="#1f2328">Joe</text>
+<rect x="612" y="392" width="86" height="30" rx="10" fill="#dff3e3" stroke="#2f80d1" stroke-width="2"/>
+<text x="655.0" y="412" text-anchor="middle" font-size="14" fill="#1f2328">Jerry</text>
+<text x="450" y="470" text-anchor="middle" font-size="12" fill="#656d76">Orange = front (next to leave). Green = back (just joined). Red dashed = the element dequeue() just removed and returned.</text>
+</svg>
